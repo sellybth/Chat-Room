@@ -1,0 +1,8 @@
+.chat-page {
+  display: flex; width: 100vw; height: 100vh; overflow: hidden;
+  background: linear-gradient(135deg,#1B1921 0%,#1f1628 40%,#2a1535 70%,#1B1921 100%);
+}
+
+.chat-main {
+  flex: 1; display: flex; flex-direction: column; overflow: hidden; min-width: 0;
+}
