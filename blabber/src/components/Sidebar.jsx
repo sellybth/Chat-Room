@@ -159,9 +159,6 @@ export default function Sidebar({ activeChatId, onSelectChat }) {
           onClick={() => setTab('contacts')} title="Contacts">
           <Users size={20} />
         </button>
-        <button className="sb-nav-btn" title="Calls">
-          <Phone size={20} />
-        </button>
       </nav>
 
     </aside>
